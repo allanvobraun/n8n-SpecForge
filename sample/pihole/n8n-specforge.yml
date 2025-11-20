@@ -1,0 +1,9 @@
+input:
+  file: openapi/main.yaml
+output:
+  file: output.ts
+project:
+  displayName: 'Pihole'
+  description: 'Test description'
+  icon: 'teste.svg'
+  version: 1
